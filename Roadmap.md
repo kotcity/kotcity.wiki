@@ -1,0 +1,28 @@
+# KotCity Roadmap
+
+Next up:
+
+* Implement upgrader so buildings can be level 2 - 5.
+* Implement land value
+* Implement pollution
+* Hook desirability to traffic and pollution layers
+* Hook crime to population / desirability / land value
+
+# Eventual stuff for 1.0
+
+* Disasters
+* Scenarios
+* Bus Depots
+* Rail for passenger / industry
+* Highways
+* One way streets
+* Avenues
+* Walking / cycling
+* Parking 
+* Airport / Seaport
+* Stadium
+* Parks
+* Advisors Screen
+* Taxes
+* Each item should cost $ <--- big one :)
+* Charts on population, total money on hand
