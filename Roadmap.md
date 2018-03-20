@@ -27,8 +27,15 @@ Next up:
 * Parks
 * Advisors Screen
 * Taxes
+* Prisons
+* Attractions (Zoo / Stadium / Park)
 * Education / Schools
 * "Districts" from Cities: Skylines where we can set taxes and stuff separate for areas of the city
 * "Building Modules / Upgrades" like from SC2013
 * Each item should cost $ <--- big one :)
 * Charts on population, total money on hand
+
+# Stretch goals
+
+* Better map gen (River / coast)
+* Import elevation data from API so users can play in their hometown
