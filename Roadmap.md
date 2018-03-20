@@ -27,5 +27,8 @@ Next up:
 * Parks
 * Advisors Screen
 * Taxes
+* Education / Schools
+* "Districts" from Cities: Skylines where we can set taxes and stuff separate for areas of the city
+* "Building Modules / Upgrades" like from SC2013
 * Each item should cost $ <--- big one :)
 * Charts on population, total money on hand
