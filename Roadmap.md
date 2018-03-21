@@ -34,8 +34,13 @@ Next up:
 * "Building Modules / Upgrades" like from SC2013
 * Each item should cost $ <--- big one :)
 * Charts on population, total money on hand
+* More ways to produce power (hydro, wind, solar, ...)
+* Mines (buildings using the map resources like coal, ...)
+* Sound effects and music
+* Mod system (similar to Steam Workshop)
 
 # Stretch goals
 
 * Better map gen (River / coast)
 * Import elevation data from API so users can play in their hometown
+* Improved graphics
