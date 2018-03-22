@@ -3,7 +3,7 @@
 Next up:
 
 * Add delay for zots. They shouldn't get mad right away.
-* Implement upgrader so buildings can be level 2 - 5.
+* Add more level 2 - 5 buildings
 * Implement land value
 * Implement pollution
 * Hook desirability to traffic and pollution layers
