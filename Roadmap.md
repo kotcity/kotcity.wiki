@@ -8,6 +8,10 @@ Next up:
 * Implement pollution
 * Hook desirability to traffic and pollution layers
 * Hook crime to population / desirability / land value
+* Schools / education
+* Hospitals / health
+* Make user able to define "districts"
+* Make user able to set ordinances / tax per district
 * In game radio to fade between soundtrack files
    * Add triggers for populations / other conditions to trigger music
 
