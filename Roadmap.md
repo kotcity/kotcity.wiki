@@ -2,11 +2,8 @@
 
 Next up:
 
-* Add delay for zots. They shouldn't get mad right away.
 * Add more level 2 - 5 buildings
 * Implement land value
-* Implement pollution
-* Hook desirability to traffic and pollution layers
 * Hook crime to population / desirability / land value
 * Schools / education
 * Hospitals / health
