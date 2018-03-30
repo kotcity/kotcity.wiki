@@ -3,13 +3,13 @@
 It's pretty easy to get going!
 * Download this -> https://www.jetbrains.com/idea/download/
 * Start it up
-* It will say "welcome"
-* Click on "import from source control"
-* "pick 'git'" 
+* It will say "Welcome" and show a window letting you create a new project, etc.
+* Click on "Import from source control"
+* Pick "git"
 * supply https://github.com/kotcity/kotcity.git for URL
 * press clone (this will take a little while)
 * It will ask to create a project. You would like to.
-* On the next screen, say "Import Project from external model" and pick "Gradle"
+* On the next screen, say "Import Project from external model" and pick "Gradle". All the other defaults should be fine.
 
 ## Running the game
 
@@ -18,6 +18,3 @@ It's pretty easy to get going!
 * Double click on run
 
 The first time will take a little while because it has to download all the packages. After that it will be relatively quick.
-
-
-after that it will download it and you'll be set to run it... it's really simple to get going
