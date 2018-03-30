@@ -8,6 +8,8 @@ It's pretty easy to get going!
 * "pick 'git'" 
 * supply https://github.com/kotcity/kotcity.git for URL
 * press clone (this will take a little while)
+* It will ask to create a project. You would like to.
+* On the next screen, say "Import Project from external model" and pick "Gradle"
 
 ## Running the game
 
