@@ -14,6 +14,7 @@ Next up:
 
 * Disasters
 * Scenarios
+* Auto-save
 * Bus Depots
 * Rail for passenger / industry
 * Highways
